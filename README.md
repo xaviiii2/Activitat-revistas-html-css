@@ -1,1 +1,0 @@
-# Activitat-revistas-html-css
